@@ -29,6 +29,11 @@ Encapsulation in Python is an object-oriented programming concept that bundles d
 on that data into a single unit (a class), while restricting direct access to some of an object's internal components.
 It helps protect data integrity, prevent accidental changes, and expose only a controlled interface.
 
+Or 
+
+Encapsulation means wrapping data (variables) and methods (functions) together inside a class and controlling access to 
+that data.
+
 class Employee:
     def __init__(self):
         self.__salary = 50000  # Private attribute
@@ -48,7 +53,7 @@ print(emp.get_salary())  # Access salary using getter
 emp.set_salary(60000)   # Update salary using setter
 print(emp.get_salary())
  
-  is a core object-oriented programming (OOP) concept where a single function, operator, or method name can work with 
+ Polymorphism is a core object-oriented programming (OOP) concept where a single function, operator, or method name can work with 
   different types of objects and behave appropriately for each. The word comes from Greek, meaning "many forms".
  
  class Dog:
