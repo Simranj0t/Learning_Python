@@ -53,8 +53,8 @@ print(emp.get_salary())  # Access salary using getter
 emp.set_salary(60000)   # Update salary using setter
 print(emp.get_salary())
  
- Polymorphism is a core object-oriented programming (OOP) concept where a single function, operator, or method name can work with 
-  different types of objects and behave appropriately for each. The word comes from Greek, meaning "many forms".
+ Polymorphism is a core object-oriented programming (OOP) concept where a single function, operator, or method name can work 
+ with different types of objects and behave appropriately for each. The word comes from Greek, meaning "many forms".
  
  class Dog:
     def speak(self):
@@ -78,4 +78,9 @@ for item in animals_and_objects:
 # Woof!
 # Meow!
 # Honk!
+
+Polymorphism can be of 2 types - 
+1. Compile time polymorphism  ( Method Overloading) Static Polymorphism
+2. Runtime polymorphism ( Method Overriding) Dynamic Polymorphism
+
  """
